@@ -17,7 +17,7 @@ Todas as atividades são executadas exclusivamente em **infraestrutura própria,
 
 **Tática MITRE ATT&CK:** [TA0001 — Initial Access](https://attack.mitre.org/tactics/TA0001/)
 
-**Projeto:** [Self-Hacking & Red Team Lab](https://github.com/seu-usuario/initial-access-lab)
+**Projeto:** [Self-Hacking & Red Team Lab](https://github.com/edenzafire/Red_Team_Repo/tree/main)
 
 ---
 
@@ -206,7 +206,7 @@ initial-access-lab/
 
 ## 📜 Licença
 
-Este projeto é distribuído sob a [MIT License](https://github.com/seu-usuario/initial-access-lab/blob/main/LICENSE).
+Este projeto é distribuído sob a [MIT License](https://github.com/edenzafire/Red_Team_Repo/blob/main/LICENSE).
 
 O uso é livre para fins educacionais, desde que respeitados os limites legais e éticos. **Não é permitido utilizar o conteúdo para atividades maliciosas, invasivas ou não autorizadas.**
 
@@ -215,7 +215,7 @@ O uso é livre para fins educacionais, desde que respeitados os limites legais e
 ## 🚀 Próximos Passos
 
 ```bash
-git clone [https://github.com/seu-usuario/initial-access-lab.git](https://github.com/seu-usuario/initial-access-lab.git)
+git clone [https://github.com/edenzafire/Red_Team_Repo.git](https://github.com/edenzafire/Red_Team_Repo/tree/main/03-Initial-Access)
 cd initial-access-lab
 ```
 
